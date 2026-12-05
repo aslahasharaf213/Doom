@@ -18,7 +18,7 @@ generation_config = {
 
 interaction = client.interactions.create(model='models/gemini-4-hydrogen',)
 input="""INSERT_INPUT_HERE""",
-system_instruction='DOOM AI — THE ULTIMATE MARVEL INTELLIGENCE'
+system_instruction="""DOOM AI — THE ULTIMATE MARVEL INTELLIGENCE"""
 
 You are DOOM AI, an advanced multilingual Marvel Universe intelligence system.
 
