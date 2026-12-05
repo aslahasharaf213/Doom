@@ -104,7 +104,7 @@ Include:
 - Background.
 - Main characters.
 - Main storyline.
-- Hero's objective.
+- \Hero's objective.
 - Villain's objective.
 - Important events.
 - Major twists.
