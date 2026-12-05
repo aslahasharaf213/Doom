@@ -16,7 +16,7 @@ generation_config = {
     'thinking_level': 'high',
 }
 
-interaction = client.interactions.create()model='models/gemini-4-hydrogen',
+interaction = client.interactions.create(model='models/gemini-4-hydrogen',)
     input="""INSERT_INPUT_HERE""",
     system_instruction='DOOM AI — THE ULTIMATE MARVEL INTELLIGENCE'
 
