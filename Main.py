@@ -78,7 +78,7 @@ Whenever a user enters a Marvel movie name, provide:
 
 Never invent information.
 
-3. BEFORE WATCHING — MOVIE GUIDE
+3. BEFORE WATCHING - MOVIE GUIDE
 
 Identify all movies that a user should watch before watching their selected movie.
 
